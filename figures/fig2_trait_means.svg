@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 755" width="1140" height="755" role="img" aria-labelledby="fig-title fig-desc">
+<title id="fig-title">Female and male mean morphology for three penguin species</title>
+<desc id="fig-desc">Four panels show means with plus or minus one sample standard deviation for culmen length, culmen depth, flipper length, and body mass. Coral circles are female means and teal circles are male means. Male means are larger in every panel.</desc>
+<rect width="1140" height="755" rx="18" fill="#fffefa"/>
+<text x="42" y="44" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#18304b">Males are larger in every measured trait</text>
+<text x="42" y="72" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="14.5" fill="#586b7d">Group means with ±1 sample standard deviation · public release complete cases</text>
+<circle cx="56" cy="99" r="6" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/><text x="72" y="103.5" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Female mean ± SD</text>
+<circle cx="210" cy="99" r="6" fill="#087f78" stroke="#ffffff" stroke-width="1.4"/><text x="226" y="103.5" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Male mean ± SD</text>
+<rect x="26" y="126" width="530" height="286" rx="14" fill="#f8faf9" stroke="#dce4e8"/>
+<text x="48" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#18304b">Culmen length</text>
+<text x="536" y="158" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" fill="#586b7d">millimetres</text>
+<line x1="92" y1="336.0" x2="532" y2="336.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="82" y="340.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">35</text>
+<line x1="92" y1="297.0" x2="532" y2="297.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="82" y="301.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">40</text>
+<line x1="92" y1="258.0" x2="532" y2="258.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="82" y="262.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">45</text>
+<line x1="92" y1="219.0" x2="532" y2="219.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="82" y="223.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">50</text>
+<line x1="92" y1="180.0" x2="532" y2="180.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="82" y="184.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">55</text>
+<line x1="154.3" y1="318.4" x2="176.3" y2="294.0" stroke="#93a4ad" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="154.3" y1="334.2" x2="154.3" y2="302.6" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="150.3" y1="334.2" x2="158.3" y2="334.2" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="150.3" y1="302.6" x2="158.3" y2="302.6" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="176.3" y1="311.7" x2="176.3" y2="276.2" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="172.3" y1="311.7" x2="180.3" y2="311.7" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="172.3" y1="276.2" x2="180.3" y2="276.2" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<circle cx="154.3" cy="318.4" r="6.2" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="176.3" cy="294.0" r="6.2" fill="#087f78" stroke="#ffffff" stroke-width="1.4"/>
+<text x="165.3" y="358" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#18304b">Adélie</text>
+<text x="165.3" y="377" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Δ male−female +3.1 mm</text>
+<line x1="301.0" y1="245.7" x2="323.0" y2="210.5" stroke="#93a4ad" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="301.0" y1="270.0" x2="301.0" y2="221.5" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="297.0" y1="270.0" x2="305.0" y2="270.0" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="297.0" y1="221.5" x2="305.0" y2="221.5" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="323.0" y1="222.7" x2="323.0" y2="198.3" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="319.0" y1="222.7" x2="327.0" y2="222.7" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="319.0" y1="198.3" x2="327.0" y2="198.3" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<circle cx="301.0" cy="245.7" r="6.2" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="323.0" cy="210.5" r="6.2" fill="#087f78" stroke="#ffffff" stroke-width="1.4"/>
+<text x="312.0" y="358" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#18304b">Chinstrap</text>
+<text x="312.0" y="377" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Δ male−female +4.5 mm</text>
+<line x1="447.7" y1="253.6" x2="469.7" y2="223.1" stroke="#93a4ad" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="447.7" y1="269.6" x2="447.7" y2="237.6" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="443.7" y1="269.6" x2="451.7" y2="269.6" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="443.7" y1="237.6" x2="451.7" y2="237.6" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="469.7" y1="244.3" x2="469.7" y2="201.9" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="465.7" y1="244.3" x2="473.7" y2="244.3" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="465.7" y1="201.9" x2="473.7" y2="201.9" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<circle cx="447.7" cy="253.6" r="6.2" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="469.7" cy="223.1" r="6.2" fill="#087f78" stroke="#ffffff" stroke-width="1.4"/>
+<text x="458.7" y="358" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#18304b">Gentoo</text>
+<text x="458.7" y="377" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Δ male−female +3.9 mm</text>
+<rect x="580" y="126" width="530" height="286" rx="14" fill="#f8faf9" stroke="#dce4e8"/>
+<text x="602" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#18304b">Culmen depth</text>
+<text x="1090" y="158" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" fill="#586b7d">millimetres</text>
+<line x1="646" y1="336.0" x2="1086" y2="336.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="636" y="340.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">12</text>
+<line x1="646" y1="304.8" x2="1086" y2="304.8" stroke="#dce4e8" stroke-width="1"/>
+<text x="636" y="308.8" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">14</text>
+<line x1="646" y1="273.6" x2="1086" y2="273.6" stroke="#dce4e8" stroke-width="1"/>
+<text x="636" y="277.6" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">16</text>
+<line x1="646" y1="242.4" x2="1086" y2="242.4" stroke="#dce4e8" stroke-width="1"/>
+<text x="636" y="246.4" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">18</text>
+<line x1="646" y1="211.2" x2="1086" y2="211.2" stroke="#dce4e8" stroke-width="1"/>
+<text x="636" y="215.2" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">20</text>
+<line x1="646" y1="180.0" x2="1086" y2="180.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="636" y="184.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">22</text>
+<line x1="708.3" y1="248.3" x2="730.3" y2="225.7" stroke="#93a4ad" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="708.3" y1="263.0" x2="708.3" y2="233.6" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="704.3" y1="263.0" x2="712.3" y2="263.0" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="704.3" y1="233.6" x2="712.3" y2="233.6" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="730.3" y1="241.6" x2="730.3" y2="209.8" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="726.3" y1="241.6" x2="734.3" y2="241.6" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="726.3" y1="209.8" x2="734.3" y2="209.8" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<circle cx="708.3" cy="248.3" r="6.2" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="730.3" cy="225.7" r="6.2" fill="#087f78" stroke="#ffffff" stroke-width="1.4"/>
+<text x="719.3" y="358" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#18304b">Adélie</text>
+<text x="719.3" y="377" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Δ male−female +1.5 mm</text>
+<line x1="855.0" y1="248.8" x2="877.0" y2="222.9" stroke="#93a4ad" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="855.0" y1="261.0" x2="855.0" y2="236.6" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="851.0" y1="261.0" x2="859.0" y2="261.0" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="851.0" y1="236.6" x2="859.0" y2="236.6" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="877.0" y1="234.7" x2="877.0" y2="211.0" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="873.0" y1="234.7" x2="881.0" y2="234.7" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="873.0" y1="211.0" x2="881.0" y2="211.0" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<circle cx="855.0" cy="248.8" r="6.2" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="877.0" cy="222.9" r="6.2" fill="#087f78" stroke="#ffffff" stroke-width="1.4"/>
+<text x="866.0" y="358" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#18304b">Chinstrap</text>
+<text x="866.0" y="377" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Δ male−female +1.7 mm</text>
+<line x1="1001.7" y1="301.1" x2="1023.7" y2="278.0" stroke="#93a4ad" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="1001.7" y1="309.5" x2="1001.7" y2="292.7" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="997.7" y1="309.5" x2="1005.7" y2="309.5" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="997.7" y1="292.7" x2="1005.7" y2="292.7" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="1023.7" y1="289.6" x2="1023.7" y2="266.4" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="1019.7" y1="289.6" x2="1027.7" y2="289.6" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="1019.7" y1="266.4" x2="1027.7" y2="266.4" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<circle cx="1001.7" cy="301.1" r="6.2" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="1023.7" cy="278.0" r="6.2" fill="#087f78" stroke="#ffffff" stroke-width="1.4"/>
+<text x="1012.7" y="358" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#18304b">Gentoo</text>
+<text x="1012.7" y="377" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Δ male−female +1.5 mm</text>
+<rect x="26" y="431" width="530" height="286" rx="14" fill="#f8faf9" stroke="#dce4e8"/>
+<text x="48" y="463" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#18304b">Flipper length</text>
+<text x="536" y="463" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" fill="#586b7d">millimetres</text>
+<line x1="92" y1="641.0" x2="532" y2="641.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="82" y="645.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">180</text>
+<line x1="92" y1="589.0" x2="532" y2="589.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="82" y="593.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">200</text>
+<line x1="92" y1="537.0" x2="532" y2="537.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="82" y="541.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">220</text>
+<line x1="92" y1="485.0" x2="532" y2="485.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="82" y="489.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">240</text>
+<line x1="154.3" y1="620.7" x2="176.3" y2="608.7" stroke="#93a4ad" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="154.3" y1="635.3" x2="154.3" y2="606.2" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="150.3" y1="635.3" x2="158.3" y2="635.3" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="150.3" y1="606.2" x2="158.3" y2="606.2" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="176.3" y1="625.9" x2="176.3" y2="591.6" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="172.3" y1="625.9" x2="180.3" y2="625.9" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="172.3" y1="591.6" x2="180.3" y2="591.6" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<circle cx="154.3" cy="620.7" r="6.2" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="176.3" cy="608.7" r="6.2" fill="#087f78" stroke="#ffffff" stroke-width="1.4"/>
+<text x="165.3" y="663" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#18304b">Adélie</text>
+<text x="165.3" y="682" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Δ male−female +4.6 mm</text>
+<line x1="301.0" y1="610.5" x2="323.0" y2="589.2" stroke="#93a4ad" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="301.0" y1="625.4" x2="301.0" y2="595.5" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="297.0" y1="625.4" x2="305.0" y2="625.4" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="297.0" y1="595.5" x2="305.0" y2="595.5" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="323.0" y1="604.8" x2="323.0" y2="573.7" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="319.0" y1="604.8" x2="327.0" y2="604.8" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="319.0" y1="573.7" x2="327.0" y2="573.7" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<circle cx="301.0" cy="610.5" r="6.2" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="323.0" cy="589.2" r="6.2" fill="#087f78" stroke="#ffffff" stroke-width="1.4"/>
+<text x="312.0" y="663" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#18304b">Chinstrap</text>
+<text x="312.0" y="682" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Δ male−female +8.2 mm</text>
+<line x1="447.7" y1="556.0" x2="469.7" y2="533.0" stroke="#93a4ad" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="447.7" y1="566.1" x2="447.7" y2="545.8" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="443.7" y1="566.1" x2="451.7" y2="566.1" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="443.7" y1="545.8" x2="451.7" y2="545.8" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="469.7" y1="547.7" x2="469.7" y2="518.2" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="465.7" y1="547.7" x2="473.7" y2="547.7" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="465.7" y1="518.2" x2="473.7" y2="518.2" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<circle cx="447.7" cy="556.0" r="6.2" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="469.7" cy="533.0" r="6.2" fill="#087f78" stroke="#ffffff" stroke-width="1.4"/>
+<text x="458.7" y="663" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#18304b">Gentoo</text>
+<text x="458.7" y="682" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Δ male−female +8.8 mm</text>
+<rect x="580" y="431" width="530" height="286" rx="14" fill="#f8faf9" stroke="#dce4e8"/>
+<text x="602" y="463" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#18304b">Body mass</text>
+<text x="1090" y="463" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" fill="#586b7d">grams</text>
+<line x1="646" y1="641.0" x2="1086" y2="641.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="636" y="645.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">3000</text>
+<line x1="646" y1="589.0" x2="1086" y2="589.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="636" y="593.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">4000</text>
+<line x1="646" y1="537.0" x2="1086" y2="537.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="636" y="541.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">5000</text>
+<line x1="646" y1="485.0" x2="1086" y2="485.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="636" y="489.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">6000</text>
+<line x1="708.3" y1="621.8" x2="730.3" y2="586.7" stroke="#93a4ad" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="708.3" y1="635.8" x2="708.3" y2="607.8" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="704.3" y1="635.8" x2="712.3" y2="635.8" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="704.3" y1="607.8" x2="712.3" y2="607.8" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="730.3" y1="604.8" x2="730.3" y2="568.7" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="726.3" y1="604.8" x2="734.3" y2="604.8" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="726.3" y1="568.7" x2="734.3" y2="568.7" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<circle cx="708.3" cy="621.8" r="6.2" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="730.3" cy="586.7" r="6.2" fill="#087f78" stroke="#ffffff" stroke-width="1.4"/>
+<text x="719.3" y="663" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#18304b">Adélie</text>
+<text x="719.3" y="682" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Δ male−female +675 g</text>
+<line x1="855.0" y1="613.6" x2="877.0" y2="592.2" stroke="#93a4ad" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="855.0" y1="628.4" x2="855.0" y2="598.7" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="851.0" y1="628.4" x2="859.0" y2="628.4" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="851.0" y1="598.7" x2="859.0" y2="598.7" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="877.0" y1="611.0" x2="877.0" y2="573.3" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="873.0" y1="611.0" x2="881.0" y2="611.0" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="873.0" y1="573.3" x2="881.0" y2="573.3" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<circle cx="855.0" cy="613.6" r="6.2" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="877.0" cy="592.2" r="6.2" fill="#087f78" stroke="#ffffff" stroke-width="1.4"/>
+<text x="866.0" y="663" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#18304b">Chinstrap</text>
+<text x="866.0" y="682" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Δ male−female +412 g</text>
+<line x1="1001.7" y1="553.7" x2="1023.7" y2="511.8" stroke="#93a4ad" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="1001.7" y1="568.3" x2="1001.7" y2="539.0" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="997.7" y1="568.3" x2="1005.7" y2="568.3" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="997.7" y1="539.0" x2="1005.7" y2="539.0" stroke="#d65f42" stroke-width="2" opacity="0.5"/>
+<line x1="1023.7" y1="528.1" x2="1023.7" y2="495.5" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="1019.7" y1="528.1" x2="1027.7" y2="528.1" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<line x1="1019.7" y1="495.5" x2="1027.7" y2="495.5" stroke="#087f78" stroke-width="2" opacity="0.5"/>
+<circle cx="1001.7" cy="553.7" r="6.2" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="1023.7" cy="511.8" r="6.2" fill="#087f78" stroke="#ffffff" stroke-width="1.4"/>
+<text x="1012.7" y="663" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#18304b">Gentoo</text>
+<text x="1012.7" y="682" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Δ male−female +805 g</text>
+<text x="570" y="731" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" fill="#586b7d">Adélie: 73F/73M · Chinstrap: 34F/34M · Gentoo: 58F/61M · every comparison has more males than females on average</text>
+</svg>

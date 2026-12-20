@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI4S 可复现科研分析"
+  short_description: "将真实科研数据转化为可验证的统计分析、图表与可交互网页报告"
+  default_prompt: "使用 $ai4s-repro-analysis 为我的科研数据制定并执行可复现的分析与可视化流程。"

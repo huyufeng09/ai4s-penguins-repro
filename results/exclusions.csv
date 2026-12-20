@@ -1,0 +1,5 @@
+population,totalRows,excludedMissingSex,excludedMissingTraitWithKnownSex,excludedTotal,includedCompleteCases,includedFemale,includedMale
+Adelie,152,6,0,6,146,73,73
+Chinstrap,68,0,0,0,68,34,34
+Gentoo,124,5,0,5,119,58,61
+Total,344,11,0,11,333,165,168

@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 1105" width="1140" height="1105" role="img" aria-labelledby="fig-title fig-desc">
+<title id="fig-title">Observed size dimorphism indices compared with Gorman et al. (2014) Table 2</title>
+<desc id="fig-desc">Three panels, one per penguin species, show six Size Dimorphism Index values. Filled coral circles are estimates from the public Palmer Penguins release with bootstrap 95 percent intervals. Open navy diamonds are published values. Negative values mean males are larger.</desc>
+<rect width="1140" height="1105" rx="18" fill="#fffefa"/>
+<text x="42" y="44" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#18304b">Replication of size dimorphism indices</text>
+<text x="42" y="72" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="14.5" fill="#586b7d">Observed estimates track the published direction — with three material numerical differences</text>
+<circle cx="54" cy="99" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="43" y1="99" x2="65" y2="99" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round"/>
+<text x="74" y="103" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Public data · SDI with bootstrap 95% CI</text>
+<path d="M 344 93 L 350 99 L 344 105 L 338 99 Z" fill="#fffefa" stroke="#18304b" stroke-width="2"/>
+<text x="360" y="103" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Published Table 2 value</text>
+<text x="1082" y="103" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" fill="#586b7d">Negative = males larger</text>
+<rect x="28" y="118" width="1084" height="282" rx="14" fill="#f8faf9" stroke="#dce4e8"/>
+<text x="50" y="149" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" fill="#18304b">Adélie penguin</text>
+<text x="50" y="170" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" fill="#586b7d">n = 73 females · 73 males</text>
+<line x1="427.8" y1="180" x2="427.8" y2="370" stroke="#dce4e8" stroke-width="1"/>
+<text x="427.8" y="389" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">-0.20</text>
+<line x1="570.0" y1="180" x2="570.0" y2="370" stroke="#dce4e8" stroke-width="1"/>
+<text x="570.0" y="389" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">-0.15</text>
+<line x1="712.2" y1="180" x2="712.2" y2="370" stroke="#dce4e8" stroke-width="1"/>
+<text x="712.2" y="389" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">-0.10</text>
+<line x1="854.4" y1="180" x2="854.4" y2="370" stroke="#dce4e8" stroke-width="1"/>
+<text x="854.4" y="389" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">-0.05</text>
+<line x1="996.7" y1="180" x2="996.7" y2="370" stroke="#96a4ae" stroke-width="1.4"/>
+<text x="996.7" y="389" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">0.00</text>
+<text x="300" y="201.5" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Culmen length</text>
+<line x1="701.6" y1="197.0" x2="812.8" y2="197.0" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="757.5" cy="197.0" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 740.7 191.0 L 746.7 197.0 L 740.7 203.0 L 734.7 197.0 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<rect x="314" y="213.0" width="768" height="27" rx="4" fill="#f3f7f5"/>
+<text x="300" y="231.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Culmen depth</text>
+<line x1="708.9" y1="226.5" x2="814.5" y2="226.5" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="762.5" cy="226.5" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 769.1 220.5 L 775.1 226.5 L 769.1 232.5 L 763.1 226.5 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<text x="300" y="260.5" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Flipper length</text>
+<line x1="896.4" y1="256.0" x2="956.9" y2="256.0" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="926.7" cy="256.0" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 939.8 250.0 L 945.8 256.0 L 939.8 262.0 L 933.8 256.0 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<rect x="314" y="272.0" width="768" height="27" rx="4" fill="#f3f7f5"/>
+<text x="300" y="290.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Body mass</text>
+<line x1="332.4" y1="285.5" x2="516.3" y2="285.5" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="427.0" cy="285.5" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 427.8 279.5 L 433.8 285.5 L 427.8 291.5 L 421.8 285.5 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<text x="300" y="319.5" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Overall · all four</text>
+<line x1="679.9" y1="315.0" x2="755.5" y2="315.0" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="718.4" cy="315.0" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 712.2 309.0 L 718.2 315.0 L 712.2 321.0 L 706.2 315.0 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<rect x="314" y="331.0" width="768" height="27" rx="4" fill="#f3f7f5"/>
+<text x="300" y="349.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Overall · excluding mass</text>
+<line x1="785.0" y1="344.5" x2="845.5" y2="344.5" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="815.6" cy="344.5" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 826.0 338.5 L 832.0 344.5 L 826.0 350.5 L 820.0 344.5 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<rect x="28" y="428" width="1084" height="282" rx="14" fill="#f8faf9" stroke="#dce4e8"/>
+<text x="50" y="459" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" fill="#18304b">Chinstrap penguin</text>
+<text x="50" y="480" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" fill="#586b7d">n = 34 females · 34 males</text>
+<line x1="427.8" y1="490" x2="427.8" y2="680" stroke="#dce4e8" stroke-width="1"/>
+<text x="427.8" y="699" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">-0.20</text>
+<line x1="570.0" y1="490" x2="570.0" y2="680" stroke="#dce4e8" stroke-width="1"/>
+<text x="570.0" y="699" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">-0.15</text>
+<line x1="712.2" y1="490" x2="712.2" y2="680" stroke="#dce4e8" stroke-width="1"/>
+<text x="712.2" y="699" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">-0.10</text>
+<line x1="854.4" y1="490" x2="854.4" y2="680" stroke="#dce4e8" stroke-width="1"/>
+<text x="854.4" y="699" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">-0.05</text>
+<line x1="996.7" y1="490" x2="996.7" y2="680" stroke="#96a4ae" stroke-width="1.4"/>
+<text x="996.7" y="699" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">0.00</text>
+<text x="300" y="511.5" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Culmen length</text>
+<line x1="646.3" y1="507.0" x2="797.9" y2="507.0" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="720.6" cy="507.0" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 683.8 501.0 L 689.8 507.0 L 683.8 513.0 L 677.8 507.0 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<rect x="314" y="523.0" width="768" height="27" rx="4" fill="#f3f7f5"/>
+<text x="300" y="541.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Culmen depth</text>
+<line x1="665.7" y1="536.5" x2="787.7" y2="536.5" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="727.4" cy="536.5" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 712.2 530.5 L 718.2 536.5 L 712.2 542.5 L 706.2 536.5 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<text x="300" y="570.5" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Flipper length</text>
+<line x1="833.4" y1="566.0" x2="915.8" y2="566.0" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="875.4" cy="566.0" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 854.4 560.0 L 860.4 566.0 L 854.4 572.0 L 848.4 566.0 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<rect x="314" y="582.0" width="768" height="27" rx="4" fill="#f3f7f5"/>
+<text x="300" y="600.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Body mass</text>
+<line x1="531.4" y1="595.5" x2="789.3" y2="595.5" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="664.6" cy="595.5" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 712.2 589.5 L 718.2 595.5 L 712.2 601.5 L 706.2 595.5 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<text x="300" y="629.5" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Overall · all four</text>
+<line x1="690.7" y1="625.0" x2="800.7" y2="625.0" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="747.0" cy="625.0" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 740.7 619.0 L 746.7 625.0 L 740.7 631.0 L 734.7 625.0 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<rect x="314" y="641.0" width="768" height="27" rx="4" fill="#f3f7f5"/>
+<text x="300" y="659.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Overall · excluding mass</text>
+<line x1="731.3" y1="654.5" x2="816.3" y2="654.5" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="774.5" cy="654.5" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 740.7 648.5 L 746.7 654.5 L 740.7 660.5 L 734.7 654.5 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<rect x="28" y="738" width="1084" height="282" rx="14" fill="#f8faf9" stroke="#dce4e8"/>
+<text x="50" y="769" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" fill="#18304b">Gentoo penguin</text>
+<text x="50" y="790" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12.5" fill="#586b7d">n = 58 females · 61 males</text>
+<line x1="427.8" y1="800" x2="427.8" y2="990" stroke="#dce4e8" stroke-width="1"/>
+<text x="427.8" y="1009" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">-0.20</text>
+<line x1="570.0" y1="800" x2="570.0" y2="990" stroke="#dce4e8" stroke-width="1"/>
+<text x="570.0" y="1009" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">-0.15</text>
+<line x1="712.2" y1="800" x2="712.2" y2="990" stroke="#dce4e8" stroke-width="1"/>
+<text x="712.2" y="1009" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">-0.10</text>
+<line x1="854.4" y1="800" x2="854.4" y2="990" stroke="#dce4e8" stroke-width="1"/>
+<text x="854.4" y="1009" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">-0.05</text>
+<line x1="996.7" y1="800" x2="996.7" y2="990" stroke="#96a4ae" stroke-width="1.4"/>
+<text x="996.7" y="1009" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">0.00</text>
+<text x="300" y="821.5" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Culmen length</text>
+<line x1="695.8" y1="817.0" x2="806.5" y2="817.0" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="752.6" cy="817.0" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 769.1 811.0 L 775.1 817.0 L 769.1 823.0 L 763.1 817.0 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<rect x="314" y="833.0" width="768" height="27" rx="4" fill="#f3f7f5"/>
+<text x="300" y="851.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Culmen depth</text>
+<line x1="653.3" y1="846.5" x2="748.7" y2="846.5" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="701.0" cy="846.5" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 712.2 840.5 L 718.2 846.5 L 712.2 852.5 L 706.2 846.5 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<text x="300" y="880.5" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Flipper length</text>
+<line x1="854.7" y1="876.0" x2="901.7" y2="876.0" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="878.5" cy="876.0" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 882.9 870.0 L 888.9 876.0 L 882.9 882.0 L 876.9 876.0 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<rect x="314" y="892.0" width="768" height="27" rx="4" fill="#f3f7f5"/>
+<text x="300" y="910.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Body mass</text>
+<line x1="436.9" y1="905.5" x2="575.1" y2="905.5" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="507.3" cy="905.5" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 513.1 899.5 L 519.1 905.5 L 513.1 911.5 L 507.1 905.5 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<text x="300" y="939.5" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Overall · all four</text>
+<line x1="673.5" y1="935.0" x2="744.5" y2="935.0" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="709.8" cy="935.0" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 712.2 929.0 L 718.2 935.0 L 712.2 941.0 L 706.2 935.0 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<rect x="314" y="951.0" width="768" height="27" rx="4" fill="#f3f7f5"/>
+<text x="300" y="969.0" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Overall · excluding mass</text>
+<line x1="743.8" y1="964.5" x2="809.5" y2="964.5" stroke="#d65f42" stroke-width="2.5" stroke-linecap="round" opacity="0.78"/>
+<circle cx="777.4" cy="964.5" r="5.5" fill="#d65f42" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M 797.6 958.5 L 803.6 964.5 L 797.6 970.5 L 791.6 964.5 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<text x="698" y="1083" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#586b7d">Size Dimorphism Index (SDI) · bootstrap intervals are an exploratory extension of the public-data replication</text>
+</svg>

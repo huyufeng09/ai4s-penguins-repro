@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "1.0",
+  "tool": "ai4s-penguins-repro/verify",
+  "status": "passed",
+  "passed": 35,
+  "total": 35,
+  "failures": [],
+  "checks": [
+    {
+      "name": "official cleaned CSV SHA-256",
+      "passed": true,
+      "detail": "penguins.csv matches the fetched official pinned-commit file"
+    },
+    {
+      "name": "official raw CSV SHA-256",
+      "passed": true,
+      "detail": "penguins_raw.csv matches the fetched official pinned-commit file"
+    },
+    {
+      "name": "input row counts",
+      "passed": true,
+      "detail": "Both official inputs contain 344 records"
+    },
+    {
+      "name": "complete-case population",
+      "passed": true,
+      "detail": "344 total -> 11 missing sex -> 333 complete; 165 female and 168 male"
+    },
+    {
+      "name": "species-specific complete cases",
+      "passed": true,
+      "detail": "Adélie 146, chinstrap 68, gentoo 119"
+    },
+    {
+      "name": "raw versus cleaned cross-check",
+      "passed": true,
+      "detail": "Both source versions contain the identical multiset of 333 complete records"
+    },
+    {
+      "name": "processed complete-case rows",
+      "passed": true,
+      "detail": "data/processed/complete_cases.csv has 333 data rows"
+    },
+    {
+      "name": "Table 2 target count",
+      "passed": true,
+      "detail": "12 trait SDIs + 6 composite averages = 18 target cells"
+    },
+    {
+      "name": "all trait estimates male-biased",
+      "passed": true,
+      "detail": "All 12 male-minus-female mean differences and SDIs have the published direction"
+    },
+    {
+      "name": "SDI formula recomputation",
+      "passed": true,
+      "detail": "Every trait SDI recomputes from stored group means within 1e-12"
+    },
+    {
+      "name": "composite averages recomputation",
+      "passed": true,
+      "detail": "Every Overall and Excluding-body-mass index equals the arithmetic mean of its component SDIs"
+    },
+    {
+      "name": "rounding, errors, and status consistency",
+      "passed": true,
+      "detail": "Rounded values, signed differences, absolute errors, and comparison labels agree with stored unrounded estimates"
+    },
+    {
+      "name": "reported replication counts",
+      "passed": true,
+      "detail": "10 exact at two decimals, 5 close, 3 material differences >0.01"
+    },
+    {
+      "name": "material differences disclosed",
+      "passed": true,
+      "detail": "Overall label remains partially reproduced with discrepancies"
+    },
+    {
+      "name": "qualitative claims evaluated",
+      "passed": true,
+      "detail": "All three prespecified qualitative claim checks pass"
+    },
+    {
+      "name": "uncertainty intervals bracket estimates",
+      "passed": true,
+      "detail": "Every bootstrap 95% percentile interval contains its point estimate"
+    },
+    {
+      "name": "uncertainty parameters",
+      "passed": true,
+      "detail": "Seed 20140305, 20,000 bootstrap resamples, 20,000 permutations"
+    },
+    {
+      "name": "permutation results stored",
+      "passed": true,
+      "detail": "All 12 exploratory Holm-adjusted permutation values are <= 0.001; composites are not assigned unperformed tests"
+    },
+    {
+      "name": "summary CSV rows",
+      "passed": true,
+      "detail": "results/trait_summary.csv has 12 data rows"
+    },
+    {
+      "name": "comparison CSV rows",
+      "passed": true,
+      "detail": "results/sdi_comparison.csv has 18 data rows"
+    },
+    {
+      "name": "exclusion CSV rows",
+      "passed": true,
+      "detail": "Three species plus one total row"
+    },
+    {
+      "name": "figure exists and is SVG: figures/fig1_sdi_replication.svg",
+      "passed": true,
+      "detail": "figures/fig1_sdi_replication.svg is a non-empty vector SVG"
+    },
+    {
+      "name": "figure exists and is SVG: figures/fig2_trait_means.svg",
+      "passed": true,
+      "detail": "figures/fig2_trait_means.svg is a non-empty vector SVG"
+    },
+    {
+      "name": "figure exists and is SVG: figures/fig3_composite_rank.svg",
+      "passed": true,
+      "detail": "figures/fig3_composite_rank.svg is a non-empty vector SVG"
+    },
+    {
+      "name": "report generated",
+      "passed": true,
+      "detail": "index.html is a complete static HTML document"
+    },
+    {
+      "name": "report includes key verdict values",
+      "passed": true,
+      "detail": "Headline counts and partial-reproduction verdict are present"
+    },
+    {
+      "name": "report contains no unfinished or broken-value markers",
+      "passed": true,
+      "detail": "No undefined, NaN, TODO, or [object Object] markers in index.html"
+    },
+    {
+      "name": "report local links resolve",
+      "passed": true,
+      "detail": "19 local references exist on disk"
+    },
+    {
+      "name": "interactive fallback present",
+      "passed": true,
+      "detail": "JavaScript explorer is progressive enhancement; static figures and tables remain available"
+    },
+    {
+      "name": "responsive and accessible presentation hooks",
+      "passed": true,
+      "detail": "Responsive, print, reduced-motion, and live-status hooks are present"
+    },
+    {
+      "name": "interactive app handles data failure",
+      "passed": true,
+      "detail": "Explorer shows an explicit fallback message if data loading fails"
+    },
+    {
+      "name": "custom Skill schema",
+      "passed": true,
+      "detail": "SKILL.md has valid required frontmatter and no scaffold placeholder"
+    },
+    {
+      "name": "custom Skill resources complete",
+      "passed": true,
+      "detail": "All 8 Skill files are retained in the project"
+    },
+    {
+      "name": "public-release secret scan",
+      "passed": true,
+      "detail": "No token, API-key, or private-key patterns found across 34 text files"
+    },
+    {
+      "name": "data are public and de-identified",
+      "passed": true,
+      "detail": "CC0-1.0 terms are bundled; dataset contains only public penguin measurements"
+    }
+  ]
+}

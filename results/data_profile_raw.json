@@ -1,0 +1,185 @@
+{
+  "tool": "ai4s-repro-analysis/profile_table",
+  "schemaVersion": "1.0",
+  "input": {
+    "path": "outputs/ai4s-penguins-repro/data/raw/palmerpenguins/penguins.csv",
+    "bytes": 15241,
+    "sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93"
+  },
+  "table": {
+    "delimiter": "comma",
+    "rows": 344,
+    "columns": 8,
+    "emptyRowsSkipped": 0,
+    "shortRows": 0,
+    "longRows": 0,
+    "headerWarnings": []
+  },
+  "profileNotes": [
+    "Only empty fields are counted as missing; other missing-value codes require codebook review.",
+    "Inferred types are screening hints, not a validated data dictionary.",
+    "Raw category values are intentionally omitted from this profile to reduce accidental disclosure."
+  ],
+  "columns": [
+    {
+      "index": 0,
+      "name": "species",
+      "inferredType": "string",
+      "nonMissing": 344,
+      "missing": 0,
+      "missingRate": 0,
+      "uniqueCount": 3,
+      "singletonCount": 0,
+      "mostFrequentCounts": [
+        152,
+        124,
+        68
+      ],
+      "minLength": 6,
+      "maxLength": 9,
+      "likelyIdentifier": false
+    },
+    {
+      "index": 1,
+      "name": "island",
+      "inferredType": "string",
+      "nonMissing": 344,
+      "missing": 0,
+      "missingRate": 0,
+      "uniqueCount": 3,
+      "singletonCount": 0,
+      "mostFrequentCounts": [
+        168,
+        124,
+        52
+      ],
+      "minLength": 5,
+      "maxLength": 9,
+      "likelyIdentifier": false
+    },
+    {
+      "index": 2,
+      "name": "bill_length_mm",
+      "inferredType": "string",
+      "nonMissing": 344,
+      "missing": 0,
+      "missingRate": 0,
+      "uniqueCount": 165,
+      "singletonCount": 67,
+      "mostFrequentCounts": [
+        7,
+        6,
+        5,
+        5,
+        5
+      ],
+      "minLength": 2,
+      "maxLength": 4,
+      "likelyIdentifier": false
+    },
+    {
+      "index": 3,
+      "name": "bill_depth_mm",
+      "inferredType": "string",
+      "nonMissing": 344,
+      "missing": 0,
+      "missingRate": 0,
+      "uniqueCount": 81,
+      "singletonCount": 13,
+      "mostFrequentCounts": [
+        12,
+        10,
+        10,
+        10,
+        10
+      ],
+      "minLength": 2,
+      "maxLength": 4,
+      "likelyIdentifier": false
+    },
+    {
+      "index": 4,
+      "name": "flipper_length_mm",
+      "inferredType": "string",
+      "nonMissing": 344,
+      "missing": 0,
+      "missingRate": 0,
+      "uniqueCount": 56,
+      "singletonCount": 7,
+      "mostFrequentCounts": [
+        22,
+        17,
+        16,
+        15,
+        14
+      ],
+      "minLength": 2,
+      "maxLength": 3,
+      "likelyIdentifier": false
+    },
+    {
+      "index": 5,
+      "name": "body_mass_g",
+      "inferredType": "string",
+      "nonMissing": 344,
+      "missing": 0,
+      "missingRate": 0,
+      "uniqueCount": 95,
+      "singletonCount": 24,
+      "mostFrequentCounts": [
+        12,
+        11,
+        10,
+        10,
+        9
+      ],
+      "minLength": 2,
+      "maxLength": 4,
+      "likelyIdentifier": false
+    },
+    {
+      "index": 6,
+      "name": "sex",
+      "inferredType": "string",
+      "nonMissing": 344,
+      "missing": 0,
+      "missingRate": 0,
+      "uniqueCount": 3,
+      "singletonCount": 0,
+      "mostFrequentCounts": [
+        168,
+        165,
+        11
+      ],
+      "minLength": 2,
+      "maxLength": 6,
+      "likelyIdentifier": false
+    },
+    {
+      "index": 7,
+      "name": "year",
+      "inferredType": "numeric",
+      "nonMissing": 344,
+      "missing": 0,
+      "missingRate": 0,
+      "uniqueCount": 3,
+      "singletonCount": 0,
+      "mostFrequentCounts": [
+        120,
+        114,
+        110
+      ],
+      "min": 2007,
+      "q1": 2007,
+      "median": 2008,
+      "q3": 2009,
+      "max": 2009,
+      "mean": 2008.02906977,
+      "sampleStdDev": 0.818355925484,
+      "integerCount": 344,
+      "negativeCount": 0,
+      "zeroCount": 0,
+      "constant": false
+    }
+  ]
+}

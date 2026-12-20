@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 585" width="1140" height="585" role="img" aria-labelledby="fig-title fig-desc">
+<title id="fig-title">Including body mass changes the species ranking of overall size dimorphism</title>
+<desc id="fig-desc">Horizontal bars show the absolute overall Size Dimorphism Index for three species with bootstrap 95 percent intervals. Blue-violet bars average all four traits; coral bars exclude body mass. Open diamonds show published Table 2 magnitudes. Excluding body mass, chinstrap has the largest point estimate, followed closely by gentoo and then Adelie.</desc>
+<rect width="1140" height="585" rx="18" fill="#fffefa"/>
+<text x="42" y="44" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#18304b">Body mass changes the species ranking</text>
+<text x="42" y="72" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="14.5" fill="#586b7d">Overall SDI magnitude · larger means stronger average sexual size dimorphism</text>
+<rect x="52" y="91" width="15" height="11" rx="2" fill="#5964a8"/><text x="75" y="102" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">All four traits</text>
+<rect x="190" y="91" width="15" height="11" rx="2" fill="#d65f42"/><text x="213" y="102" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Excluding body mass</text>
+<path d="M 380 91 L 386 97 L 380 103 L 374 97 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/><text x="396" y="102" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#18304b">Published value</text>
+<line x1="236.0" y1="142" x2="236.0" y2="475" stroke="#dce4e8" stroke-width="1"/>
+<text x="236.0" y="499" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12" fill="#586b7d">0.00</text>
+<line x1="368.5" y1="142" x2="368.5" y2="475" stroke="#dce4e8" stroke-width="1"/>
+<text x="368.5" y="499" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12" fill="#586b7d">0.02</text>
+<line x1="501.0" y1="142" x2="501.0" y2="475" stroke="#dce4e8" stroke-width="1"/>
+<text x="501.0" y="499" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12" fill="#586b7d">0.04</text>
+<line x1="633.4" y1="142" x2="633.4" y2="475" stroke="#dce4e8" stroke-width="1"/>
+<text x="633.4" y="499" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12" fill="#586b7d">0.06</text>
+<line x1="765.9" y1="142" x2="765.9" y2="475" stroke="#dce4e8" stroke-width="1"/>
+<text x="765.9" y="499" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12" fill="#586b7d">0.08</text>
+<line x1="898.4" y1="142" x2="898.4" y2="475" stroke="#dce4e8" stroke-width="1"/>
+<text x="898.4" y="499" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12" fill="#586b7d">0.10</text>
+<line x1="1030.9" y1="142" x2="1030.9" y2="475" stroke="#dce4e8" stroke-width="1"/>
+<text x="1030.9" y="499" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="12" fill="#586b7d">0.12</text>
+<line x1="236" y1="142" x2="236" y2="475" stroke="#8b9ba6" stroke-width="1.4"/>
+<text x="650" y="531" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" fill="#586b7d">|SDI| · linear scale · bootstrap 95% intervals shown as whiskers</text>
+<text x="52" y="195" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#18304b">Adélie penguin</text>
+<text x="222" y="175" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">All four</text>
+<rect x="236" y="163.5" width="647.9" height="15" rx="4" fill="#5964a8" opacity="0.86"/>
+<line x1="797.5" y1="171" x2="973.7" y2="171" stroke="#18304b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="797.5" y1="167" x2="797.5" y2="175" stroke="#18304b" stroke-width="1.5"/>
+<line x1="973.7" y1="167" x2="973.7" y2="175" stroke="#18304b" stroke-width="1.5"/>
+<text x="247" y="175" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">0.098</text>
+<path d="M 898.4 165 L 904.4 171 L 898.4 177 L 892.4 171 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<text x="222" y="215" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Excluding mass</text>
+<rect x="236" y="203.5" width="421.7" height="15" rx="4" fill="#d65f42" opacity="0.86"/>
+<line x1="588.0" y1="211" x2="729.0" y2="211" stroke="#18304b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="588.0" y1="207" x2="588.0" y2="215" stroke="#18304b" stroke-width="1.5"/>
+<line x1="729.0" y1="207" x2="729.0" y2="215" stroke="#18304b" stroke-width="1.5"/>
+<text x="247" y="215" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">0.064</text>
+<path d="M 633.4 205 L 639.4 211 L 633.4 217 L 627.4 211 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<text x="52" y="306" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#18304b">Chinstrap penguin</text>
+<text x="222" y="286" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">All four</text>
+<rect x="236" y="274.5" width="581.4" height="15" rx="4" fill="#5964a8" opacity="0.86"/>
+<line x1="692.5" y1="282" x2="948.5" y2="282" stroke="#18304b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="692.5" y1="278" x2="692.5" y2="286" stroke="#18304b" stroke-width="1.5"/>
+<line x1="948.5" y1="278" x2="948.5" y2="286" stroke="#18304b" stroke-width="1.5"/>
+<text x="247" y="286" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">0.088</text>
+<path d="M 832.2 276 L 838.2 282 L 832.2 288 L 826.2 282 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<text x="222" y="326" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Excluding mass</text>
+<rect x="236" y="314.5" width="517.5" height="15" rx="4" fill="#d65f42" opacity="0.86"/>
+<line x1="655.9" y1="322" x2="853.9" y2="322" stroke="#18304b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="655.9" y1="318" x2="655.9" y2="326" stroke="#18304b" stroke-width="1.5"/>
+<line x1="853.9" y1="318" x2="853.9" y2="326" stroke="#18304b" stroke-width="1.5"/>
+<text x="247" y="326" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">0.078</text>
+<path d="M 832.2 316 L 838.2 322 L 832.2 328 L 826.2 322 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<text x="52" y="417" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#18304b">Gentoo penguin</text>
+<text x="222" y="397" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">All four</text>
+<rect x="236" y="385.5" width="667.9" height="15" rx="4" fill="#5964a8" opacity="0.86"/>
+<line x1="823.3" y1="393" x2="988.6" y2="393" stroke="#18304b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="823.3" y1="389" x2="823.3" y2="397" stroke="#18304b" stroke-width="1.5"/>
+<line x1="988.6" y1="389" x2="988.6" y2="397" stroke="#18304b" stroke-width="1.5"/>
+<text x="247" y="397" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">0.101</text>
+<path d="M 898.4 387 L 904.4 393 L 898.4 399 L 892.4 393 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+<text x="222" y="437" text-anchor="end" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" fill="#586b7d">Excluding mass</text>
+<rect x="236" y="425.5" width="510.7" height="15" rx="4" fill="#d65f42" opacity="0.86"/>
+<line x1="672.0" y1="433" x2="825.0" y2="433" stroke="#18304b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="672.0" y1="429" x2="672.0" y2="437" stroke="#18304b" stroke-width="1.5"/>
+<line x1="825.0" y1="429" x2="825.0" y2="437" stroke="#18304b" stroke-width="1.5"/>
+<text x="247" y="437" font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">0.077</text>
+<path d="M 699.7 427 L 705.7 433 L 699.7 439 L 693.7 433 Z" fill="#fffefa" stroke="#18304b" stroke-width="1.8"/>
+</svg>

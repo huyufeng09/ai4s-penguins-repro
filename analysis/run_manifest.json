@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-20T11:59:14.139Z",
+  "skill": {
+    "name": "ai4s-repro-analysis",
+    "root": "skills/ai4s-repro-analysis",
+    "entrypoint": "skills/ai4s-repro-analysis/SKILL.md",
+    "entrypointSha256": "d9cb5c6e0d92e6aed64b2f92e48c520aa2cf5558b50cf8d561ed836b3505ca95",
+    "files": [
+      {
+        "path": "skills/ai4s-repro-analysis/agents/openai.yaml",
+        "bytes": 291,
+        "sha256": "9f3fc5b0c1664437a7cf8bf151a86fd1657c97a1f7a0903416feeebaa13cb69b"
+      },
+      {
+        "path": "skills/ai4s-repro-analysis/assets/analysis-log-template.md",
+        "bytes": 1919,
+        "sha256": "4f92858ec9a81c8b6f086de8f9c33fff47943995e4f5dd87d5adbac4ae3f896f"
+      },
+      {
+        "path": "skills/ai4s-repro-analysis/assets/report-template.md",
+        "bytes": 3061,
+        "sha256": "e10829b5c7a5695276054cca9cb6866418e100e5a331a5710a014f0647ed4785"
+      },
+      {
+        "path": "skills/ai4s-repro-analysis/references/original-study-protocol.md",
+        "bytes": 6045,
+        "sha256": "564795fd97e86c281b362c615d4c21937bdb896028e197e252ad07eed51e10fb"
+      },
+      {
+        "path": "skills/ai4s-repro-analysis/references/replication-protocol.md",
+        "bytes": 5553,
+        "sha256": "064d1f6d9f7c0163f8e25f5af9cebf885c9ecd6bc12ea0740b21666bae8a63ba"
+      },
+      {
+        "path": "skills/ai4s-repro-analysis/scripts/make_manifest.mjs",
+        "bytes": 6115,
+        "sha256": "98c993a238d554ba866bf07290278774952afa3e0ee44bbf8101be89a6149e7d"
+      },
+      {
+        "path": "skills/ai4s-repro-analysis/scripts/profile_table.mjs",
+        "bytes": 11461,
+        "sha256": "83bae8e343284e71aed9be7f2caf6d7c1239b6b18f5f0d7b3548435925203220"
+      },
+      {
+        "path": "skills/ai4s-repro-analysis/SKILL.md",
+        "bytes": 12038,
+        "sha256": "d9cb5c6e0d92e6aed64b2f92e48c520aa2cf5558b50cf8d561ed836b3505ca95"
+      }
+    ]
+  },
+  "git": null,
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "commands": [
+    "node src/analyze.mjs",
+    "node src/render_figures.mjs",
+    "node src/build_report.mjs",
+    "node src/verify.mjs"
+  ],
+  "inputs": [
+    {
+      "path": "data/raw/palmerpenguins/penguins_raw.csv",
+      "bytes": 53098,
+      "sha256": "144f623143c9360fd77322a4f86acb06dc198814dbd2669724c63e6457b907bd"
+    },
+    {
+      "path": "data/raw/palmerpenguins/penguins.csv",
+      "bytes": 15241,
+      "sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "analysis/analysis_log.md",
+      "bytes": 11867,
+      "sha256": "5c41b0d9471fc56e4676482f6c6ca145a727f94b683c19326b08c714339559a1"
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 4013,
+      "sha256": "c5839c83dcb1d9d64dc5685024bc8af0d16b90cfadce525fe2f588712a41ca6e"
+    },
+    {
+      "path": "assets/favicon.svg",
+      "bytes": 549,
+      "sha256": "bd9abd1b0e6f322954d0157f5bf15c106268cc518968ab57100b765d0ede6ade"
+    },
+    {
+      "path": "assets/styles.css",
+      "bytes": 22010,
+      "sha256": "8d11a2f184630f89a46d25a246d0735b42e1e83ab42588f0c4fa7eb75e2c7b63"
+    },
+    {
+      "path": "data/processed/complete_cases.csv",
+      "bytes": 14792,
+      "sha256": "00c0270e57e561629ef97702bbfef0d88d7f4a62ba73ea926977e94340852b9e"
+    },
+    {
+      "path": "figures/fig1_sdi_replication.svg",
+      "bytes": 16048,
+      "sha256": "c9be18cc337f600db7c11ed6e0ae3824bb7734638dea7ba80b14c291d49e000c"
+    },
+    {
+      "path": "figures/fig2_trait_means.svg",
+      "bytes": 22061,
+      "sha256": "ba7f408224c18d0766b788b20252f722d79e7365b3bedb3495f7e1a3ff5b970f"
+    },
+    {
+      "path": "figures/fig3_composite_rank.svg",
+      "bytes": 8569,
+      "sha256": "a210e8f125b12bc5921ec532c857b09192987ad43d0f0273b18bd90d967669f8"
+    },
+    {
+      "path": "index.html",
+      "bytes": 35335,
+      "sha256": "8498b020969714aa03e4ff5fba38f219946d01a40a55d7e6e69f49e4fcd8e21a"
+    },
+    {
+      "path": "package.json",
+      "bytes": 604,
+      "sha256": "e710ed59213ef109c7c9214041f5eec256cc7d65af6afd1afca110c317cf2c78"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7933,
+      "sha256": "e98e4c5b0fb2772cd0cc74f54b82784796ba4894d30324f76655a87f0ad32c54"
+    },
+    {
+      "path": "results/data_profile_raw.json",
+      "bytes": 3945,
+      "sha256": "50338815c1496a0c879b6a46958d61273f9361e89c7f1bf28cbf322a1123a088"
+    },
+    {
+      "path": "results/exclusions.csv",
+      "bytes": 249,
+      "sha256": "6c0247bdf5d936de9cc2d86c016f72ec9a9bccf2ba90fa6476308392b515e0b8"
+    },
+    {
+      "path": "results/metrics.json",
+      "bytes": 19460,
+      "sha256": "ed3167383a2be5963cf39b866f04a6f8709d5ba45c42a96ac637ea0818ca4f75"
+    },
+    {
+      "path": "results/sdi_comparison.csv",
+      "bytes": 5879,
+      "sha256": "c0c0849712186c5c48c2ec34c4ed20d42a894083b4f116d4122476ff9ca6c34d"
+    },
+    {
+      "path": "results/trait_summary.csv",
+      "bytes": 2004,
+      "sha256": "07d4a8c2bf6fc9bab07f2483a1c767f096f7bf567f7c93c99d493a1d40f8b8d8"
+    },
+    {
+      "path": "results/verification_report.json",
+      "bytes": 5927,
+      "sha256": "1c1b8791f0e65a8f5235d455db9a2b504444a22689af8e9e8507209241b1a4da"
+    },
+    {
+      "path": "src/analyze.mjs",
+      "bytes": 23291,
+      "sha256": "ae7187c7273e1686258d995177428d6765b8beb49931e8295fe9e8a0431ae8f8"
+    },
+    {
+      "path": "src/build_report.mjs",
+      "bytes": 35562,
+      "sha256": "7d9a6962669b4a350a020f3533eb43eabd146cbc6324f916a2b2f33628ba6015"
+    },
+    {
+      "path": "src/render_figures.mjs",
+      "bytes": 19372,
+      "sha256": "3e6e03ffef00ca11af7af7ee11ba65384fd1876b07c1d7f9e2031d566769f90a"
+    },
+    {
+      "path": "src/verify.mjs",
+      "bytes": 13144,
+      "sha256": "b94db7d1b77b5684ff619f4d63bfb6ca2f8b2d9a98d5c1e07486080a610583b0"
+    }
+  ],
+  "notes": [
+    "Frozen replication plan and complete invocation record in analysis/analysis_log.md"
+  ]
+}
